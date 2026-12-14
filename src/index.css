@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-obsidian: #090909;
+  --color-graphite: #171717;
+  --color-industrial: #FFC400;
+  --color-industrial-deep: #FFB000;
+  --color-ember: #F97316;
+  --color-steel: #D1D5DB;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #090909;
+    color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.industrial-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.industrial-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(9, 9, 9, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(9, 9, 9, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.hazard-stripe {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #ffc400,
+    #ffc400 10px,
+    #171717 10px,
+    #171717 20px
+  );
+}
+
+.cta-glow {
+  box-shadow: 0 10px 32px -6px rgba(255, 196, 0, 0.32);
+}
+
+.cta-glow:hover {
+  box-shadow: 0 14px 40px -4px rgba(255, 196, 0, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
