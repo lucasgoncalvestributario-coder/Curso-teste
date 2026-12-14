@@ -39,23 +39,23 @@ export function PainSection() {
           </div>
 
           <div className="md:col-span-7">
-            <p className="font-mono text-[11px] font-bold tracking-[0.16em] text-[#FFC400] uppercase">
-              O PROBLEMA
+            <p className="font-mono text-[11px] font-bold tracking-[0.14em] text-[#FFC400] uppercase">
+              O Problema
             </p>
-            <h2 className="mt-1.5 font-display text-2xl leading-tight font-extrabold text-white uppercase sm:text-3xl">
-              TERMINOU O CURSO, MAS NÃO SABE COMO CONSEGUIR A PRIMEIRA VAGA?
+            <h2 className="mt-1.5 font-display text-2xl leading-tight font-bold text-white sm:text-3xl">
+              Por que muitos alunos travam após receber o certificado
             </h2>
 
             <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
               {PAIN_POINTS.map((item) => (
                 <div
                   key={item.id}
-                  className="rounded-md border border-white/10 bg-[#090909] p-4"
+                  className="rounded-lg border border-white/10 bg-[#090909] p-4"
                 >
                   <div className="mb-2 flex h-8 w-8 items-center justify-center rounded bg-[#171717] border border-white/10">
                     {renderIcon(item.iconName)}
                   </div>
-                  <h3 className="font-display text-base font-bold text-white uppercase">
+                  <h3 className="font-display text-base font-bold text-white">
                     {item.title}
                   </h3>
                   <p className="mt-1 text-xs leading-relaxed text-[#D1D5DB]">

@@ -24,8 +24,6 @@ export interface FaqItem {
   answer: string;
 }
 
-export const PRODUCT_PRICE = '59,00';
-
 export const HERO_IMAGE_PATH = '/src/assets/images/hero_excavator_site_1797272798064.jpg';
 export const PAIN_IMAGE_PATH = '/src/assets/images/pain_operator_helmet_1797272800080.jpg';
 export const FLEET_IMAGE_PATH = '/src/assets/images/machines_fleet_earthwork_1797272799883.jpg';
@@ -117,35 +115,35 @@ export const BONUS_MATERIALS: BonusMaterial[] = [
 ];
 
 export const OFFER_INCLUDED: string[] = [
-  '7 módulos práticos em PDF',
+  '7 módulos práticos passo a passo',
   'Modelo de currículo editável',
   'Mensagens prontas para WhatsApp',
-  'Guia de entrevista + Plano de 30 dias',
+  'Guia de entrevista e Plano de 30 dias',
 ];
 
 export const FAQ_ITEMS: FaqItem[] = [
   {
     id: 'faq-1',
-    question: 'O treinamento é em vídeo?',
+    question: 'Como funciona o treinamento?',
     answer:
-      'Não. Todo o conteúdo é entregue em materiais digitais em PDF, fáceis de ler no celular.',
+      'É um guia prático 100% digital, dividido em 7 módulos de leitura rápida e direta para você acessar pelo celular ou computador.',
   },
   {
     id: 'faq-2',
     question: 'Serve para quem não tem experiência?',
     answer:
-      'Sim. O guia foi feito exatamente para quem concluiu o curso e busca a primeira oportunidade.',
+      'Sim. O treinamento foi criado para operadores de máquinas pesadas que concluíram o curso e buscam a primeira oportunidade.',
   },
   {
     id: 'faq-3',
     question: 'Existe garantia de emprego?',
     answer:
-      'Não. O guia oferece orientação prática e ferramentas de preparação, sem promessa de contratação.',
+      'Não. O material oferece orientação prática, roteiros e ferramentas de preparação profissional, sem promessa de contratação.',
   },
   {
     id: 'faq-4',
-    question: 'Como recebo o material após pagar?',
+    question: 'Como recebo o acesso?',
     answer:
-      'O acesso é liberado na área de membros logo após a confirmação do pagamento.',
+      'O acesso é liberado imediatamente na área de membros logo após a confirmação do pagamento.',
   },
 ];

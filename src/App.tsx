@@ -22,7 +22,7 @@ export default function App() {
       <footer className="border-t border-white/10 bg-[#090909] py-6 pb-20 text-center text-xs text-neutral-500 md:pb-6">
         <div className="mx-auto max-w-5xl px-4">
           <p className="font-semibold text-neutral-300">
-            Do Certificado ao Primeiro Emprego · Produto 100% digital em PDF
+            Do Certificado ao Primeiro Emprego · Treinamento 100% digital
           </p>
           <p className="mt-1">
             © {new Date().getFullYear()} Todos os direitos reservados. Material

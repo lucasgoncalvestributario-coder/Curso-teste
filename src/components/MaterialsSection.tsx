@@ -27,23 +27,23 @@ export function MaterialsSection() {
       className="bg-[#171717] py-10 sm:py-14 border-b border-white/10"
     >
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
-        <p className="font-mono text-[11px] font-bold tracking-[0.16em] text-[#FFC400] uppercase">
-          MATERIAIS EXTRAS INCLUSOS
+        <p className="font-mono text-[11px] font-bold tracking-[0.14em] text-[#FFC400] uppercase">
+          Materiais Extras Inclusos
         </p>
-        <h2 className="mt-1.5 font-display text-2xl leading-tight font-extrabold text-white uppercase sm:text-3xl">
-          FERRAMENTAS PARA APLICAR NA PRÁTICA.
+        <h2 className="mt-1.5 font-display text-2xl leading-tight font-bold text-white sm:text-3xl">
+          Ferramentas para aplicar na prática
         </h2>
 
         <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {BONUS_MATERIALS.map((item) => (
             <div
               key={item.id}
-              className="rounded-md border border-white/10 bg-[#090909] p-4 transition-colors duration-150 hover:border-[#FFC400]/50"
+              className="rounded-lg border border-white/10 bg-[#090909] p-4 transition-colors duration-150 hover:border-[#FFC400]/50"
             >
               <div className="mb-2.5 flex h-8 w-8 items-center justify-center rounded bg-[#171717] border border-white/10">
                 {renderBonusIcon(item.iconName)}
               </div>
-              <h3 className="font-display text-lg font-bold text-white uppercase">
+              <h3 className="font-display text-lg font-bold text-white">
                 {item.title}
               </h3>
               <p className="mt-1 text-xs leading-relaxed text-[#D1D5DB]">

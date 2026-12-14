@@ -12,11 +12,11 @@ export function ModulesSection() {
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="font-mono text-[11px] font-bold tracking-[0.16em] text-[#FFC400] uppercase">
-              O TREINAMENTO EM PDF
+            <p className="font-mono text-[11px] font-bold tracking-[0.14em] text-[#FFC400] uppercase">
+              O Treinamento
             </p>
-            <h2 className="mt-1.5 font-display text-2xl leading-tight font-extrabold text-white uppercase sm:text-3xl">
-              7 MÓDULOS PRÁTICOS E DIRETOS.
+            <h2 className="mt-1.5 font-display text-2xl leading-tight font-bold text-white sm:text-3xl">
+              O que você vai aprender nos 7 módulos
             </h2>
           </div>
 
@@ -43,7 +43,7 @@ export function ModulesSection() {
                 {mod.number}
               </span>
               <div className="flex flex-col gap-0.5 sm:flex-row sm:items-baseline sm:gap-3">
-                <h3 className="font-display text-lg font-bold text-white uppercase">
+                <h3 className="font-display text-lg font-bold text-white">
                   {mod.title}
                 </h3>
                 <span className="hidden text-neutral-600 sm:inline">·</span>

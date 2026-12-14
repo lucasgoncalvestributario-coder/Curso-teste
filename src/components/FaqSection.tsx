@@ -15,11 +15,11 @@ export function FaqSection() {
       className="bg-[#171717] py-10 sm:py-14"
     >
       <div className="mx-auto max-w-3xl px-4 sm:px-6">
-        <p className="font-mono text-[11px] font-bold tracking-[0.16em] text-[#FFC400] uppercase">
-          DÚVIDAS RÁPIDAS
+        <p className="font-mono text-[11px] font-bold tracking-[0.14em] text-[#FFC400] uppercase">
+          Dúvidas Rápidas
         </p>
-        <h2 className="mt-1.5 font-display text-2xl leading-tight font-extrabold text-white uppercase sm:text-3xl">
-          PERGUNTAS FREQUENTES
+        <h2 className="mt-1.5 font-display text-2xl leading-tight font-bold text-white sm:text-3xl">
+          Perguntas frequentes
         </h2>
 
         <div className="mt-5 divide-y divide-white/10 rounded-lg border border-white/10 bg-[#090909]">
